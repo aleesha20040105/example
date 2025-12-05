@@ -1,4 +1,4 @@
 #include<stdio.h>
 void main(){
-    printf("Hello India");
+    printf("Hello world");
 }
